@@ -1,6 +1,11 @@
+
+
 # Odoo Timer Application
 
 A Flutter timer application built for tracking time spent on projects and tasks. This application demonstrates modern Flutter development practices including state management, navigation, and custom UI components.
+
+![Odoo Timer App Screenshot 1](assets/github/odoo1.png)
+![Odoo Timer App Screenshot 2](assets/github/odoo2.png)
 
 ## Features
 
